@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vidyashree Patil</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    color:#333;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav h2{
+    color:#6c63ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#6c63ff;
+    transform:scale(1.1);
+}
+
+section{
+    min-height:100vh;
+    padding:60px 80px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.home{
+    text-align:center;
+    animation:slideIn 2s ease;
+}
+
+.home h1{
+    font-size:55px;
+    color:#6c63ff;
+}
+
+.home p{
+    margin-top:20px;
+    font-size:24px;
+    animation:fadeIn 3s ease;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.08);
+    animation:slideUp 1.5s ease;
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+h2{
+    color:#6c63ff;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.skill-box{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.4s;
+    font-weight:bold;
+}
+
+.skill-box:hover{
+    transform:scale(1.1) rotate(2deg);
+    background:#6c63ff;
+    color:white;
+}
+
+.project{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.project:hover{
+    transform:translateX(15px);
+}
+
+.project a{
+    color:#6c63ff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:white;
+    box-shadow:0 -2px 10px rgba(0,0,0,0.08);
+    font-weight:bold;
+}
+
+@keyframes slideIn{
+    from{
+        transform:translateX(-100%);
+        opacity:0;
+    }
+    to{
+        transform:translateX(0);
+        opacity:1;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes slideUp{
+    from{
+        transform:translateY(80px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Portfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+    </ul>
+</nav>
+
+<section class="home" id="home">
+    <h1>Hi, I'm Vidyashree Patil</h1>
+    <p>Aspiring Software Developer | CSE Graduate</p>
+</section>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hi, I’m Vidyashree Patil, a Computer Science Engineering graduate passionate about software development and coding.
+            <br><br>
+            I have skills in Java, HTML, CSS, MySQL, SQL, DSA, and OOPs.
+            <br><br>
+            I enjoy learning new technologies and solving real-world problems through programming.
+            <br><br>
+            I’m eager to grow my skills and build a successful career in the IT industry.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JAVA</div>
+        <div class="skill-box">OOPS</div>
+        <div class="skill-box">SQL</div>
+        <div class="skill-box">MYSQL</div>
+        <div class="skill-box">DSA</div>
+        <div class="skill-box">CORE JAVA</div>
+        <div class="skill-box">Collections</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Learning Management System</h3>
+        <br>
+        <a href="https://github.com/patilvidya28/Learning-Management-Systems-" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>Malware Detection using API Call Analysis</h3>
+        <br>
+        <a href="https://github.com/patilvidya28/Malware-Detection" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>Job Notification Tracker</h3>
+        <br>
+        <a href="https://github.com/patilvidya28/job-compass" target="_blank">View Project</a>
+    </div>
+</section>
+
+<footer>
+    Gmail: vidyakpatil007@gmail.com
+</footer>
+
+</body>
+</html>
